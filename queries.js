@@ -1,6 +1,3 @@
-load( "/collections/S2.04.restaurants.json" );
-
-
 // 1. Mostrar tots els documents en la col·lecció Restaurants.
 db.restaurants.find();
 
@@ -192,5 +189,3 @@ db.restaurants.find(
   { "grades.score": { $gt: 80, $lt: 100 } },
   { restaurant_id: 1, name: 1, "grades.grade": 1, "grades.score": 1, _id: 0 }
 );
-
-db.dropDatabase();
