@@ -9,3 +9,5 @@ Load the .json as a collection.
 
 Execute the queries inside mongosh:
 `sudo docker exec -it mongolia mongosh`
+
+#ITA.S2.04
